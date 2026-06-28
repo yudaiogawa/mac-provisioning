@@ -17,6 +17,7 @@ homebrew_packages:
   - { name: gdbm }
   - { name: gh }
   - { name: git }
+  - { name: git-secrets }
   - { name: gibo }
   - { name: git-flow }
   - { name: goenv }
