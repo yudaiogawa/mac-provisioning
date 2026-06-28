@@ -9,6 +9,7 @@ homebrew_packages:
   - { name: asdf }
   - { name: awscli }
   - { name: carthage }
+  - { name: blueutil }
   - { name: claude-code }
   - { name: docker-compose }
   - { name: emojify }
